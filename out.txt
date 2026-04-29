@@ -1,0 +1,677 @@
+[INFO] [launch]: All log files can be found below /home/roger/.ros/log/2026-04-28-07-30-53-409377-JRPC-79217
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ign gazebo-1]: process started with pid [79218]
+[INFO] [parameter_bridge-2]: process started with pid [79221]
+[INFO] [robot_state_publisher-3]: process started with pid [79223]
+[INFO] [create-4]: process started with pid [79225]
+[INFO] [static_transform_publisher-5]: process started with pid [79227]
+[INFO] [static_transform_publisher-6]: process started with pid [79229]
+[INFO] [rviz2-7]: process started with pid [79231]
+[INFO] [map_server-8]: process started with pid [79233]
+[INFO] [amcl-9]: process started with pid [79236]
+[INFO] [lifecycle_manager-10]: process started with pid [79238]
+[INFO] [controller_server-11]: process started with pid [79246]
+[INFO] [smoother_server-12]: process started with pid [79252]
+[INFO] [planner_server-13]: process started with pid [79263]
+[INFO] [behavior_server-14]: process started with pid [79269]
+[INFO] [bt_navigator-15]: process started with pid [79275]
+[INFO] [waypoint_follower-16]: process started with pid [79286]
+[INFO] [velocity_smoother-17]: process started with pid [79309]
+[INFO] [lifecycle_manager-18]: process started with pid [79315]
+[static_transform_publisher-5] [WARN] [1777383054.223323013] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-6] [WARN] [1777383054.225138007] []: Old-style arguments are deprecated; see --help for new-style arguments
+[rviz2-7] Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+[static_transform_publisher-6] [INFO] [1777383054.281511146] [lidar_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-6] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-6] from 'lidar_link' to 'differential_drive_robot/base_footprint/gpu_lidar'
+[robot_state_publisher-3] [INFO] [1777383054.290018035] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-3] [INFO] [1777383054.291107572] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-3] [INFO] [1777383054.291152230] [robot_state_publisher]: got segment caster_link
+[robot_state_publisher-3] [INFO] [1777383054.291170057] [robot_state_publisher]: got segment depth_camera_link
+[robot_state_publisher-3] [INFO] [1777383054.291186168] [robot_state_publisher]: got segment lidar_link
+[robot_state_publisher-3] [INFO] [1777383054.291200087] [robot_state_publisher]: got segment wheel1_link
+[robot_state_publisher-3] [INFO] [1777383054.291213768] [robot_state_publisher]: got segment wheel2_link
+[static_transform_publisher-5] [INFO] [1777383054.295571292] [camera_points_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'depth_camera_link' to 'differential_drive_robot/base_footprint/rgbd_camera'
+[lifecycle_manager-10] [INFO] [1777383054.326697605] [lifecycle_manager_localization]: Creating
+[lifecycle_manager-10] [INFO] [1777383054.333546699] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[create-4] [INFO] [1777383054.341487711] [ros_gz_sim]: Requesting list of world names.
+[map_server-8] [INFO] [1777383054.409359212] [map_server]: 
+[map_server-8] 	map_server lifecycle node launched. 
+[map_server-8] 	Waiting on external lifecycle transitions to activate
+[map_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-8] [INFO] [1777383054.409541023] [map_server]: Creating
+[controller_server-11] [INFO] [1777383054.413921903] [controller_server]: 
+[controller_server-11] 	controller_server lifecycle node launched. 
+[controller_server-11] 	Waiting on external lifecycle transitions to activate
+[controller_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-11] [INFO] [1777383054.440686437] [controller_server]: Creating controller server
+[smoother_server-12] [INFO] [1777383054.461921184] [smoother_server]: 
+[smoother_server-12] 	smoother_server lifecycle node launched. 
+[smoother_server-12] 	Waiting on external lifecycle transitions to activate
+[smoother_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-12] [INFO] [1777383054.467292083] [smoother_server]: Creating smoother server
+[planner_server-13] [INFO] [1777383054.471752758] [planner_server]: 
+[planner_server-13] 	planner_server lifecycle node launched. 
+[planner_server-13] 	Waiting on external lifecycle transitions to activate
+[planner_server-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-14] [INFO] [1777383054.479236068] [behavior_server]: 
+[behavior_server-14] 	behavior_server lifecycle node launched. 
+[behavior_server-14] 	Waiting on external lifecycle transitions to activate
+[behavior_server-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-13] [INFO] [1777383054.483734553] [planner_server]: Creating
+[lifecycle_manager-18] [INFO] [1777383054.504438203] [lifecycle_manager_navigation]: Creating
+[bt_navigator-15] [INFO] [1777383054.507449647] [bt_navigator]: 
+[bt_navigator-15] 	bt_navigator lifecycle node launched. 
+[bt_navigator-15] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-15] [INFO] [1777383054.513667554] [bt_navigator]: Creating
+[amcl-9] [INFO] [1777383054.521112469] [amcl]: 
+[amcl-9] 	amcl lifecycle node launched. 
+[amcl-9] 	Waiting on external lifecycle transitions to activate
+[amcl-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-9] [INFO] [1777383054.522105497] [amcl]: Creating
+[lifecycle_manager-18] [INFO] [1777383054.530013313] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[waypoint_follower-16] [INFO] [1777383054.534868956] [waypoint_follower]: 
+[waypoint_follower-16] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-16] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-16] [INFO] [1777383054.535670603] [waypoint_follower]: Creating
+[lifecycle_manager-10] [INFO] [1777383054.547553485] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-10] [INFO] [1777383054.547631857] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-8] [INFO] [1777383054.549674236] [map_server]: Configuring
+[map_server-8] [ERROR] [1777383054.551085144] [map_server]: Caught exception in callback for transition 10
+[map_server-8] [ERROR] [1777383054.551132625] [map_server]: Original error: parameter 'yaml_filename' is not initialized
+[map_server-8] [WARN] [1777383054.551165700] [map_server]: Callback returned ERROR during the transition: configure
+[map_server-8] [FATAL] [1777383054.551185016] [map_server]: Lifecycle node map_server does not have error state implemented
+[lifecycle_manager-10] [ERROR] [1777383054.553591274] [lifecycle_manager_localization]: Failed to change state for node: map_server
+[lifecycle_manager-10] [ERROR] [1777383054.553669621] [lifecycle_manager_localization]: Failed to bring up all requested nodes. Aborting bringup.
+[planner_server-13] [INFO] [1777383054.572695557] [global_costmap.global_costmap]: 
+[planner_server-13] 	global_costmap lifecycle node launched. 
+[planner_server-13] 	Waiting on external lifecycle transitions to activate
+[planner_server-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-13] [INFO] [1777383054.573708301] [global_costmap.global_costmap]: Creating Costmap
+[velocity_smoother-17] [INFO] [1777383054.591135878] [velocity_smoother]: 
+[velocity_smoother-17] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-17] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-11] [INFO] [1777383054.612514286] [local_costmap.local_costmap]: 
+[controller_server-11] 	local_costmap lifecycle node launched. 
+[controller_server-11] 	Waiting on external lifecycle transitions to activate
+[controller_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-11] [INFO] [1777383054.613225969] [local_costmap.local_costmap]: Creating Costmap
+[ign gazebo-1] Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+[lifecycle_manager-18] [INFO] [1777383054.717380147] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-18] [INFO] [1777383054.717489079] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-11] [INFO] [1777383054.720579662] [controller_server]: Configuring controller interface
+[controller_server-11] [INFO] [1777383054.720941068] [controller_server]: getting goal checker plugins..
+[controller_server-11] [INFO] [1777383054.721133687] [controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-11] [INFO] [1777383054.721203428] [local_costmap.local_costmap]: Configuring
+[controller_server-11] [INFO] [1777383054.774365242] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-11] [INFO] [1777383054.787218226] [local_costmap.local_costmap]: Subscribed to Topics: scan camera
+[controller_server-11] [INFO] [1777383054.822603747] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-11] [INFO] [1777383054.822694438] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-11] [INFO] [1777383054.829710785] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-11] [INFO] [1777383054.853622129] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-11] [INFO] [1777383054.854759318] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-11] [INFO] [1777383054.855133241] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-11] [INFO] [1777383054.856487243] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-11] [WARN] [1777383054.860285830] [controller_server]: Controller period is less then model dt, consider setting it equal
+[controller_server-11] [INFO] [1777383054.863130303] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-11] [INFO] [1777383054.863215498] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-11] [INFO] [1777383054.864199200] [controller_server]: ObstaclesCritic instantiated with 1 power and 20.000000 / 1.200000 weights. Critic will collision check based on footprint cost.
+[controller_server-11] [INFO] [1777383054.864249129] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-11] [INFO] [1777383054.865483906] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015748 weights. Critic will collision check based on footprint cost.
+[controller_server-11] [INFO] [1777383054.865521303] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[controller_server-11] [INFO] [1777383054.865814125] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-11] [INFO] [1777383054.865891323] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-11] [INFO] [1777383054.866232576] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-11] [INFO] [1777383054.866250633] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-11] [INFO] [1777383054.866910504] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 6.000000 weight
+[controller_server-11] [INFO] [1777383054.866933657] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-11] [INFO] [1777383054.868838517] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-11] [INFO] [1777383054.869317645] [controller_server]: PathAngleCritic instantiated with 1 power and 1.500000 weight. Reversing allowed.
+[controller_server-11] [INFO] [1777383054.869344179] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-11] [INFO] [1777383054.870279525] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-11] [INFO] [1777383054.870312660] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-11] [INFO] [1777383054.872924402] [controller_server]: Optimizer reset
+[controller_server-11] [INFO] [1777383054.878149650] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-11] [INFO] [1777383054.878192447] [controller_server]: Controller Server has FollowPath  controllers available.
+[rviz2-7] [INFO] [1777383054.888433106] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-7] [INFO] [1777383054.888663266] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[lifecycle_manager-18] [INFO] [1777383054.896858592] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-12] [INFO] [1777383054.897412092] [smoother_server]: Configuring smoother server
+[smoother_server-12] [INFO] [1777383054.917288709] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[rviz2-7] [INFO] [1777383054.919487524] [rviz2]: Stereo is NOT SUPPORTED
+[smoother_server-12] [INFO] [1777383054.921791306] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-18] [INFO] [1777383054.939472855] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-13] [INFO] [1777383054.939958991] [planner_server]: Configuring
+[planner_server-13] [INFO] [1777383054.940007194] [global_costmap.global_costmap]: Configuring
+[planner_server-13] [INFO] [1777383054.949298144] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-13] [INFO] [1777383054.960166940] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-13] [INFO] [1777383054.966034798] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-13] [INFO] [1777383054.966112540] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-13] [INFO] [1777383054.968347382] [global_costmap.global_costmap]: Subscribed to Topics: scan camera
+[planner_server-13] [INFO] [1777383054.983740145] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-13] [INFO] [1777383054.983827450] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-13] [INFO] [1777383054.985087934] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-13] [FATAL] [1777383055.006828700] [planner_server]: Failed to create global planner. Exception: According to the loaded plugin descriptions the class nav2_navfn_planner::NavfnPlanner with base class type nav2_core::GlobalPlanner does not exist. Declared types are  nav2_navfn_planner/NavfnPlanner nav2_smac_planner/SmacPlanner2D nav2_smac_planner/SmacPlannerHybrid nav2_smac_planner/SmacPlannerLattice nav2_theta_star_planner/ThetaStarPlanner
+[lifecycle_manager-18] [ERROR] [1777383055.007557432] [lifecycle_manager_navigation]: Failed to change state for node: planner_server
+[lifecycle_manager-18] [ERROR] [1777383055.007619571] [lifecycle_manager_navigation]: Failed to bring up all requested nodes. Aborting bringup.
+[ign gazebo-1] [1;36m[Dbg] [gz.cc:161] [0m[1;36mSubscribing to [[0m[1;36m/gazebo/starting_world[0m[1;36m].[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [gz.cc:163] [0m[1;36mWaiting for a world to be set from the GUI...[0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mReceived world [[0m[1;32m/home/roger/Github/TCSM/install/diff_drive_gz_sim/share/diff_drive_gz_sim/worlds/restaurant_world.sdf[0m[1;32m] from the GUI.[0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [gz.cc:167] [0m[1;36mUnsubscribing from [[0m[1;36m/gazebo/starting_world[0m[1;36m].[0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mIgnition Gazebo Server v[0m[1;32m6.17.0[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/home/roger/Github/TCSM/install/diff_drive_gz_sim/share/diff_drive_gz_sim/worlds/restaurant_world.sdf[0m[1;32m].[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [Physics.cc:804] [0m[1;36mLoaded [[0m[1;36mignition::physics::dartsim::Plugin[0m[1;36m] from library [[0m[1;36m/usr/lib/x86_64-linux-gnu/ign-physics-5/engine-plugins/libignition-physics-dartsim-plugin.so[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Physics[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mCreate service on [[0m[1;32m/world/empty/create[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mRemove service on [[0m[1;32m/world/empty/remove[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPose service on [[0m[1;32m/world/empty/set_pose[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPose service on [[0m[1;32m/world/empty/set_pose_vector[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mLight configuration service on [[0m[1;32m/world/empty/light_config[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPhysics service on [[0m[1;32m/world/empty/set_physics[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates service on [[0m[1;32m/world/empty/set_spherical_coordinates[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mEnable collision service on [[0m[1;32m/world/empty/enable_collision[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mDisable collision service on [[0m[1;32m/world/empty/disable_collision[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mMaterial service on [[0m[1;32m/world/empty/visual_config[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mMaterial service on [[0m[1;32m/world/empty/wheel_slip[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::UserCommands[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::SceneBroadcaster[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mgz::sim::systems::Contact[0m[1;36m] for entity [[0m[1;36m1[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32m3[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/empty[0m[1;32m/control], [[0m[1;32m/world/empty[0m[1;32m/control/state] and [[0m[1;32m/world/empty[0m[1;32m/playback/control][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mempty[0m[1;32m] initialized with [[0m[1;32m1ms[0m[1;32m] physics profile.[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[rviz2-7] [INFO] [1777383055.284044322] [rviz2]: Stereo is NOT SUPPORTED
+[create-4] [INFO] [1777383055.328601467] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[create-4] [INFO] [1777383055.341268435] [ros_gz_sim]: Requested creation of entity.
+[create-4] [INFO] [1777383055.341341442] [ros_gz_sim]: OK creation of entity.
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:/qml/StyleDialog.qml:112:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:/qml/StyleDialog.qml:105:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:/qml/StyleDialog.qml:98:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:102:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:/qml/PluginMenu.qml:27:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/Gazebo/GazeboDrawer.qml:242:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[INFO] [create-4]: process has finished cleanly [pid 79225]
+[parameter_bridge-2] [INFO] [1777383055.498659426] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (ignition.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.506672858] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (ignition.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.514971060] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (ignition.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.615324936] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (ignition.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.620400744] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /model/differential_drive_robot/cmd_vel (ignition.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.622578822] [ros_gz_bridge]: Creating GZ->ROS Bridge: [scan (ignition.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.625165493] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera/image (ignition.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.628616611] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera/camera_info (ignition.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.631696804] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera/depth_image (ignition.msgs.Image) -> /camera/depth/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1777383055.635244690] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/world/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera/points (ignition.msgs.PointCloudPacked) -> /camera/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:57:5: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m[Msg] [0m[1;32mIgnition Gazebo GUI    v[0m[1;32m6.17.0[0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [Gui.cc:253] [0m[1;36mWaiting for subscribers to [[0m[1;36m/gazebo/starting_world[0m[1;36m]...[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Application.cc:92] [0m[1;36mInitializing application.[0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:555] [0m[1;36mCreate main window[0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [PathManager.cc:66] [0m[1;36mRequesting resource paths through [[0m[1;36m/gazebo/resource_paths/get[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Gui.cc:333] [0m[1;36mGUI requesting list of world names. The server may be busy [0m[1;36mdownloading resources. Please be patient.[0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [PathManager.cc:55] [0m[1;36mReceived resource paths.[0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Gui.cc:391] [0m[1;36mRequesting GUI from [[0m[1;36m/world/empty/gui/info[0m[1;36m]...[0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [GuiRunner.cc:145] [0m[1;36mRequesting initial state from [[0m[1;36m/world/empty/state[0m[1;36m]...[0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading config [[0m[1;32m/home/roger/.ignition/gazebo/6/gui.config[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mMinimalScene[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32m3D View[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMinimalScene[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libMinimalScene.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mEntityContextMenuPlugin[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity Context Menu[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityContextMenuPlugin[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libEntityContextMenuPlugin.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mGzSceneManager[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScene Manager[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mGzSceneManager[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libGzSceneManager.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mInteractiveViewControl[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view controller topic advertised on [[0m[1;32m/gui/camera/view_control[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera reference visual topic advertised on [[0m[1;32m/gui/camera/view_control/reference_visual[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view control sensitivity advertised on [[0m[1;32m/gui/camera/view_control/sensitivity[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mInteractive view control[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mInteractiveViewControl[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libInteractiveViewControl.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mCameraTracking[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCamera tracking[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCameraTracking[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libCameraTracking.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/Spawn/Spawn.qml:32:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/WorldControl/WorldControl.qml:30:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mMarkerManager[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/empty/stats[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mMarker Manager[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMarkerManager[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libMarkerManager.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mSelectEntities[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSelect entities[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSelectEntities[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libSelectEntities.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mSpawn[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSpawn[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSpawn[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libSpawn.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mVisualizationCapabilities[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as transparent service on [[0m[1;32m/gui/view/transparent[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as wireframes service on [[0m[1;32m/gui/view/wireframes[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView center of mass service on [[0m[1;32m/gui/view/com[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView inertia service on [[0m[1;32m/gui/view/inertia[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView collisions service on [[0m[1;32m/gui/view/collisions[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView joints service on [[0m[1;32m/gui/view/joints[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView frames service on [[0m[1;32m/gui/view/frames[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mVisualization capabilities[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mVisualizationCapabilities[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libVisualizationCapabilities.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mWorldControl[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing world control service [[0m[1;32m/world/empty/control[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/empty/stats[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [WorldControl.cc:246] [0m[1;36mUsing an event to share WorldControl msgs with the server[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld control[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldControl[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libWorldControl.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mWorldStats[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/empty/stats[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld stats[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldStats[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libWorldStats.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/TransformControl/TransformControl.qml:104:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/TransformControl/TransformControl.qml:99:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/TransformControl/TransformControl.qml:94:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/TransformControl/TransformControl.qml:89:3: QML Connections: Implicitly defined onFoo properties in Connections are deprecated. Use this syntax instead: function onFoo(<arguments>) { ... }[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityTree/EntityTree.qml:148:7: QML ToolButton: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityTree/EntityTree.qml:148:7: QML ToolButton: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/WorldStats/WorldStats.qml:53:3: QML RowLayout: Binding loop detected for property "x"[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:52:3: QML RenderWindowOverlay: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::/EntityContextMenuPlugin/EntityContextMenuPlugin.qml:67:3: QML EntityContextMenu: Detected anchors on an item that is managed by a layout. This is undefined behavior; use Layout.alignment instead.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[Wrn] [OBJLoader.cc:202] [0m[1;33mMissing material for shape[[0m[1;33mVisitorChair_Col_Cube.009[0m[1;33m] [0m[1;33min OBJ file[[0m[1;33m/home/roger/.ignition/fuel/fuel.gazebosim.org/openrobotics/models/visitorchair/3/meshes/VisitorChair_Col.obj[0m[1;33m][0m[1;33m[0m
+[ign gazebo-1] [1;33m[Wrn] [OBJLoader.cc:91] [0m[1;33mBoth `d` and `Tr` parameters defined for "NurseDesk". Use the value of `d` for dissolve (line 8 in .mtl.)[0m
+[ign gazebo-1] [1;33m[0m
+[ign gazebo-1] [1;33m[Wrn] [Model.hh:69] [0m[1;33mSkipping serialization / deserialization for models [0m[1;33mwith //pose/@relative_to attribute.[0m[1;33m[0m
+[ign gazebo-1] [1;33m[Wrn] [Component.hh:144] [0m[1;33mTrying to serialize component with data type [[0m[1;33mN3sdf3v125WorldE[0m[1;33m], which doesn't have [0m[1;33m`operator<<`. Component will not be serialized.[0m[1;33m[0m
+[ign gazebo-1] [[1;32m].[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:501] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m3[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mDiffDrive subscribing to twist messages on [[0m[1;32m/model/differential_drive_robot/cmd_vel[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mignition::gazebo::systems::DiffDrive[0m[1;36m] for entity [[0m[1;36m170[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mignition::gazebo::systems::JointStatePublisher[0m[1;36m] for entity [[0m[1;36m170[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:506] [0m[1;36mConfiguring Sensors system[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:431] [0m[1;36mSensorsPrivate::Run[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SystemManager.cc:73] [0m[1;36mLoaded system [[0m[1;36mignition::gazebo::systems::Sensors[0m[1;36m] for entity [[0m[1;36m170[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:411] [0m[1;36mSensorsPrivate::RenderThread started[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:258] [0m[1;36mWaiting for init[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [UserCommands.cc:1303] [0m[1;36mCreated entity [[0m[1;36m170[0m[1;36m] named [[0m[1;36mdifferential_drive_robot[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/empty/scene/info[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/empty/scene/deletion[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/empty/state[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/empty[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [EntityComponentManager.cc:1623] [0m[1;36mUpdated state thread iterators: [0m[1;36m12[0m[1;36m threads processing around [0m[1;36m16[0m[1;36m entities each.[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:528] [0m[1;36mExiting postupdate worker thread ([0m[1;36mExiting postupdate worker thread ([Dbg] [SimulationRunner.cc:528] [0m[1;36mExiting postupdate worker thread ([0m[1;36m10[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m10[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:501] [0m[1;36mCreating PostUpdate worker threads: [0m[1;36m6[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m0[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Component.hh:189] [0m[1;33mTrying to deserialize component with data type [[0m[1;33mN3sdf3v125WorldE[0m[1;33m], which doesn't have [0m[1;33m`operator>>`. Component will not be deserialized.[0m[1;33m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m1[0m[1;31;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mShapes[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mShapes[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mShapes[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libShapes.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mLights[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mLights[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mLights[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libLights.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mTransformControl[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [TransformControl.cc:222] [0m[1;36mLegacy mode is disabled; this plugin must be used with [0m[1;36mMinimalScene.[0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mTransform control[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mTransformControl[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libTransformControl.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mScreenshot[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mScreenshot service on [[0m[1;32m/gui/screenshot[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScreenshot[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mScreenshot[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gui-6/plugins/libScreenshot.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mCopyPaste[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCopy/Paste[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCopyPaste[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libCopyPaste.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mComponentInspector[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mComponent inspector[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mComponentInspector[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libComponentInspector.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:426] [0m[1;36mLoading plugin [[0m[1;36mEntityTree[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity tree[0m[1;32m] to main window[0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityTree[0m[1;32m] from path [[0m[1;32m/usr/lib/x86_64-linux-gnu/ign-gazebo-6/plugins/gui/libEntityTree.so[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:296] [0m[1;36mLoading window config[0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing server control service [[0m[1;32m/server_control[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:569] [0m[1;36mApplying config[0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [MinimalScene.cc:602] [0m[1;36mCreate scene [[0m[1;36mscene[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [OBJLoader.cc:91] [0m[1;33mBoth `d` and `Tr` parameters defined for "NurseDesk". Use the value of `d` for dissolve (line 8 in .mtl.)[0m
+[ign gazebo-1] [1;33m[0m
+[rviz2-7] [INFO] [1777383057.955862265] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.003 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383057.989571686] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.033 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.024629305] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.067 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.053176476] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.100 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.121263339] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.133 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.187932639] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.166 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.248260672] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.199 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.314832049] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.232 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.347068274] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.265 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.437143517] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.298 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.470947824] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.331 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.539116480] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.364 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.594278556] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.397 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.627228512] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.430 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.658428295] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.463 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.693317163] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.496 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.765474342] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.528 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.791045433] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.562 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.853883025] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.595 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.914486466] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.628 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.946385207] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.661 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383058.979694011] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.694 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.042539594] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.727 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.076785108] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.760 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.139909713] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.793 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.171261933] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.826 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.235970420] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.859 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.269549436] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.892 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.334670527] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.925 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.428948171] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.958 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.462385593] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 0.991 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.554346416] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.023 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.588594315] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.057 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.618990224] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.090 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.653744660] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.123 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.685054671] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.156 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.750607698] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.189 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.811932050] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.222 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.876663956] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.255 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.909066349] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.288 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383059.972083311] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.321 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.005353037] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.354 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.098626207] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.387 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.163644367] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.420 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.197729985] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.453 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.229434770] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.486 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.260643750] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.518 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.290701550] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.552 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.388436426] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.585 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.422738475] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.618 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.485661556] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.651 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.579241031] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.684 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.612321730] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.717 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.645404033] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.750 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.677117518] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.783 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.742785762] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.816 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.806471276] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.849 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.866018911] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.882 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.900323070] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.915 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.933881179] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.948 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383060.999231192] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 1.981 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.061093570] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.013 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.123337963] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.047 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.155402850] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.080 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.187909037] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.113 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.220341979] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.146 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.252106639] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.179 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.319569460] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.212 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.380593828] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.245 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.411935089] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.278 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.477558266] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.311 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.539895019] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.344 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.571470994] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.377 for reason 'discarding message because the queue is full'
+[parameter_bridge-2] [INFO] [1777383061.580745254] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[rviz2-7] [INFO] [1777383061.602413458] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.410 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.670745582] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.443 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.705213082] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.476 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.798004553] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.508 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.867642241] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.542 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.926714263] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.575 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383061.997551805] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.608 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.051575745] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.641 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.082097961] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.674 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.114187157] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.707 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.179981113] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.740 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.249440398] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.773 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.309177458] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.806 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.339200041] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.839 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.404392402] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.872 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.498851762] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.905 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.531043537] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.938 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.562991902] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 2.971 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.629660790] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.003 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.660957670] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.037 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.722991519] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.070 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.757702023] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.103 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.823337031] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.136 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.885903444] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.169 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383062.984282171] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.202 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.043293639] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.235 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.105994991] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.268 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.139121322] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.301 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.172212577] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.334 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.203318474] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.367 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.271806927] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.400 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.331042723] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.433 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.364329307] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.466 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.428408915] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.499 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.490476354] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.531 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.523764798] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.565 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.588551946] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.598 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.620935633] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.631 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.655459853] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.664 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.716853398] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.697 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.779338308] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.730 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.846266958] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.763 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.939334546] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.796 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383063.972036487] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.829 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383064.035600905] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.862 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383064.068213567] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.895 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383064.099598581] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.928 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383064.131551321] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.961 for reason 'discarding message because the queue is full'
+[rviz2-7] [INFO] [1777383064.196989893] [rviz2]: Message Filter dropping message: frame 'differential_drive_robot/base_footprint/rgbd_camera' at time 3.994 for reason 'discarding message because the queue is full'
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[lifecycle_manager-18] [INFO] [1777383064.207089363] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-18] [INFO] [1777383064.207292327] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[smoother_server-12] [INFO] [1777383064.207142359] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-12] [INFO] [1777383064.207317422] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-12] [INFO] [1777383064.207441759] [smoother_server]: Cleaning up
+[bt_navigator-15] [INFO] [1777383064.207126805] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-15] [INFO] [1777383064.207336823] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-15] [INFO] [1777383064.207472577] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[static_transform_publisher-5] [INFO] [1777383064.207167012] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-3] [INFO] [1777383064.207964417] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-17] [INFO] [1777383064.208039213] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-17] [INFO] [1777383064.208209218] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-17] [INFO] [1777383064.208281265] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[behavior_server-14] [INFO] [1777383064.208066974] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-14] [INFO] [1777383064.208212107] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-14] [INFO] [1777383064.208274903] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[waypoint_follower-16] [INFO] [1777383064.208081173] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[waypoint_follower-16] [INFO] [1777383064.208211905] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-16] [INFO] [1777383064.208276897] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[planner_server-13] [INFO] [1777383064.208155038] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-13] [INFO] [1777383064.208361965] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-13] [INFO] [1777383064.208494578] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1777383064.208178743] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-10] [INFO] [1777383064.208296036] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[rviz2-7] [INFO] [1777383064.210875859] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-6] [INFO] [1777383064.211504851] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-11] [INFO] [1777383064.211866052] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-11] [INFO] [1777383064.212006753] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-11] [INFO] [1777383064.212098839] [controller_server]: Cleaning up
+[controller_server-11] [INFO] [1777383064.212194217] [MPPIController]: Cleaned up MPPI Controller: FollowPath
+[controller_server-11] [INFO] [1777383064.212306168] [local_costmap.local_costmap]: Cleaning up
+[behavior_server-14] [INFO] [1777383064.212718047] [behavior_server]: Destroying
+[velocity_smoother-17] [INFO] [1777383064.213437195] [velocity_smoother]: Destroying
+[parameter_bridge-2] [INFO] [1777383064.213485270] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-8] [INFO] [1777383064.214881469] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-8] [INFO] [1777383064.215098249] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-8] [INFO] [1777383064.215201555] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[map_server-8] [INFO] [1777383064.225101978] [map_server]: Destroying
+[amcl-9] [INFO] [1777383064.216486922] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-9] [INFO] [1777383064.217440077] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-9] [INFO] [1777383064.217547376] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[amcl-9] [INFO] [1777383064.223333199] [amcl]: Destroying
+[bt_navigator-15] [INFO] [1777383064.225546162] [bt_navigator]: Destroying
+[waypoint_follower-16] [INFO] [1777383064.227218962] [waypoint_follower]: Destroying
+[lifecycle_manager-10] [INFO] [1777383064.227327788] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[smoother_server-12] [INFO] [1777383064.229888147] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[smoother_server-12] [INFO] [1777383064.244808978] [smoother_server]: Destroying
+[planner_server-13] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[planner_server-13]          at line 127 in ./src/class_loader.cpp
+[planner_server-13] [INFO] [1777383064.270287015] [global_costmap.global_costmap]: Destroying
+[planner_server-13] [ERROR] [1777383064.270341641] [global_costmap.global_costmap]: Unable to start transition 2 from current state cleaningup: Could not publish transition: publisher's context is invalid, at ./src/rcl/publisher.c:389, at ./src/rcl_lifecycle.c:368
+[lifecycle_manager-18] [INFO] [1777383064.270981412] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[planner_server-13] [INFO] [1777383064.282240178] [planner_server]: Destroying
+[controller_server-11] [INFO] [1777383064.283337061] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-11] [INFO] [1777383064.285667104] [local_costmap.local_costmap]: Destroying
+[controller_server-11] [INFO] [1777383064.288778378] [controller_server]: Destroying
+[INFO] [lifecycle_manager-10]: process has finished cleanly [pid 79238]
+[INFO] [velocity_smoother-17]: process has finished cleanly [pid 79309]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 79227]
+[INFO] [waypoint_follower-16]: process has finished cleanly [pid 79286]
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:52: TypeError: Cannot read property 'dialogOnExitText' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:54: TypeError: Cannot read property 'exitDialogShowCloseGui' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:53: TypeError: Cannot read property 'exitDialogShowShutdown' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:251: TypeError: Cannot read property 'showDrawer' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:/qml/SideDrawer.qml:93: TypeError: Cannot read property 'showDefaultDrawerOpts' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:/qml/IgnSplit.qml:56: TypeError: Cannot read property 'pluginCount' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:41: TypeError: Cannot read property 'toolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:42: TypeError: Cannot read property 'toolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:43: TypeError: Cannot read property 'toolBarColorDark' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:44: TypeError: Cannot read property 'toolBarTextColorDark' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:45: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:46: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:47: TypeError: Cannot read property 'pluginToolBarColorDark' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:48: TypeError: Cannot read property 'pluginToolBarTextColorDark' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:50: TypeError: Cannot read property 'defaultExitAction' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:51: TypeError: Cannot read property 'showDialogOnExit' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:55: TypeError: Cannot read property 'exitDialogShutdownText' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:56: TypeError: Cannot read property 'exitDialogCloseGuiText' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:66: TypeError: Cannot read property 'toolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:76: TypeError: Cannot read property 'toolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:219: TypeError: Cannot read property 'showPluginMenu' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:202: TypeError: Cannot read property 'showDrawer' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] qrc:qml/Main.qml:188: TypeError: Cannot read property 'showDrawer' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 79221]
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:128: TypeError: Cannot read property 'pluginToolBarColorLight' of null[0m[1;33m[0m
+[ign gazebo-1] [1;33m[GUI] [Wrn] [Application.cc:797] [0m[1;33m[QT] file::qml/IgnCard.qml:139: TypeError: Cannot read property 'pluginToolBarTextColorLight' of null[0m[1;33m[0m
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 79229]
+[INFO] [map_server-8]: process has finished cleanly [pid 79233]
+[INFO] [robot_state_publisher-3]: process has finished cleanly [pid 79223]
+[INFO] [bt_navigator-15]: process has finished cleanly [pid 79275]
+[INFO] [behavior_server-14]: process has finished cleanly [pid 79269]
+[INFO] [amcl-9]: process has finished cleanly [pid 79236]
+[INFO] [smoother_server-12]: process has finished cleanly [pid 79252]
+[INFO] [lifecycle_manager-18]: process has finished cleanly [pid 79315]
+[INFO] [planner_server-13]: process has finished cleanly [pid 79263]
+[INFO] [controller_server-11]: process has finished cleanly [pid 79246]
+[ign gazebo-1] [1;36m[GUI] [Dbg] [TransformControl.cc:531] [0m[1;36mTransformControl plugin is using camera [[0m[1;36mscene::Camera(65527)[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Spawn.cc:289] [0m[1;36mSpawn plugin is using camera [[0m[1;36mscene::Camera(65527)[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [SelectEntities.cc:451] [0m[1;36mSelectEntities plugin is using camera [[0m[1;36mscene::Camera(65527)[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [MarkerManager.cc:173] [0m[1;36mAdvertise [0m[1;36m/marker[0m[1;36m/list service.[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [MarkerManager.cc:183] [0m[1;36mAdvertise [0m[1;36m/marker[0m[1;36m/list.[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [MarkerManager.cc:193] [0m[1;36mAdvertise [0m[1;36m/marker[0m[1;36m_array.[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [CameraTracking.cc:181] [0m[1;36mCameraTrackingPrivate plugin is moving camera [[0m[1;36mscene::Camera(65527)[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to service on [[0m[1;32m/gui/move_to[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow service on [[0m[1;32m/gui/follow[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to pose service on [[0m[1;32m/gui/move_to/pose[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera pose topic advertised on [[0m[1;32m/gui/camera/pose[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow offset service on [[0m[1;32m/gui/follow/offset[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [InteractiveViewControl.cc:174] [0m[1;36mInteractiveViewControl plugin is moving camera [[0m[1;36mscene::Camera(65527)[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [EntityContextMenuPlugin.cc:79] [0m[1;36mEntity context menu plugin is using camera [[0m[1;36mscene::Camera(65527)[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [SignalHandler.cc:141] [0m[1;36mReceived signal[[0m[1;36m2[0m[1;36m].[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Gui.cc:472] [0m[1;36mShutting down ign-gazebo-gui[0m[1;36m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [Application.cc:140] [0m[1;36mTerminating application.[0m[1;36m[0m
+[ign gazebo-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[GUI] [Dbg] [MinimalScene.cc:657] [0m[1;36mDestroy scene [[0m[1;36mscene[0m[1;36m][0m[1;36m[0m
+[INFO] [rviz2-7]: process has finished cleanly [pid 79231]
+[ign gazebo-1] 6m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m2[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m3[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:512] [0m[1;36mCreating postupdate worker thread ([0m[1;36m4[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:610] [0m[1;36mInitialization needed[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:270] [0m[1;36mInitializing render context[0m[1;36m[0m
+[ign gazebo-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mignition-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[ign gazebo-1] [1;36m[Dbg] [RenderUtil.cc:2591] [0m[1;36mCreate scene [[0m[1;36mscene[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:610] [0m[1;36mInitialization needed[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:284] [0m[1;36mRendering Thread initialized[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [RgbdCameraSensor.cc:219] [0m[1;36mRGB images for [[0m[1;36mdifferential_drive_robot::base_footprint::rgbd_camera[0m[1;36m] advertised on [[0m[1;36mworld/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera[0m[1;36m/image][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [RgbdCameraSensor.cc:233] [0m[1;36mDepth images for [[0m[1;36mdifferential_drive_robot::base_footprint::rgbd_camera[0m[1;36m] advertised on [[0m[1;36mworld/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera[0m[1;36m/depth_image][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [RgbdCameraSensor.cc:247] [0m[1;36mPoints for [[0m[1;36mdifferential_drive_robot::base_footprint::rgbd_camera[0m[1;36m] advertised on [[0m[1;36mworld/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera[0m[1;36m/points][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [CameraSensor.cc:705] [0m[1;36mCamera info for [[0m[1;36mdifferential_drive_robot::base_footprint::rgbd_camera[0m[1;36m] advertised on [[0m[1;36mworld/empty/model/differential_drive_robot/link/base_footprint/sensor/rgbd_camera/camera_info[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Lidar.cc:138] [0m[1;36mLaser scans for [[0m[1;36mdifferential_drive_robot::base_footprint::gpu_lidar[0m[1;36m] advertised on [[0m[1;36mscan[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [GpuLidarSensor.cc:163] [0m[1;36mLidar points for [[0m[1;36mdifferential_drive_robot::base_footprint::gpu_lidar[0m[1;36m] advertised on [[0m[1;36mscan/points[0m[1;36m][0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SignalHandler.cc:141] [0m[1;36mReceived signal[[0m[1;36m2[0m[1;36m].[0m
+[ign gazebo-1] [1;36m[Dbg] [ServerPrivate.cc:110] [0m[1;36mServer received signal[[0m[1;36m2[0m[1;36m][0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:439] [0m[1;36mSensorsPrivate::Stop[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:425] [0m[1;36mSensorsPrivate::RenderThread stopped[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [gz.cc:410] [0m[1;36mShutting down ign-gazebo-server[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [SimulationRunner.cc:528] [0m[1;36mExiting postupdate worker thread ([0m[1;36m1[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m
+[ign gazebo-1] [Dbg] [SimulationRunner.cc:528] [0m[1;36m[0m
+[ign gazebo-1] [1;36mExiting postupdate worker thread ([0m[1;36mExiting postupdate worker thread ([0m[1;36mExiting postupdate worker thread ([0m[1;36mExiting postupdate worker thread ([0m[1;36m4[0m[1;36m)[0m[1;36m30[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[0m
+[ign gazebo-1] [1;36mExiting postupdate worker thread ([0m[1;36mExiting postupdate worker thread ([0m[1;36m2[0m[1;36m)[0m[1;36m[0m
+[ign gazebo-1] [1;36m[Dbg] [Sensors.cc:439] [0m[1;36mSensorsPrivate::Stop[0m[1;36m[0m
+[ERROR] [ign gazebo-1]: process has died [pid 79218, exit code -2, cmd 'ruby /usr/bin/ign gazebo -r -v 4 /home/roger/Github/TCSM/install/diff_drive_gz_sim/share/diff_drive_gz_sim/worlds/restaurant_world.sdf --force-version 6'].
+[INFO] [launch]: process[ign gazebo-1] was required: shutting down launched system
