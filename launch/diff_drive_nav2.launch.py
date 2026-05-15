@@ -17,7 +17,7 @@ def generate_launch_description():
     bridge_params = os.path.join(pkg_share, 'parameters', 'bridge_parameters.yaml')
     slam_params = os.path.join(pkg_share, 'parameters', 'mapper_params_online_async.yaml')
     nav2_params = os.path.join(pkg_share, 'parameters', 'nav2_params.yaml')
-    map_yaml = os.path.join(pkg_share, 'maps', 'map.yaml')
+    map_yaml = os.path.join(pkg_share, 'maps', 'test_map_5.yaml')
     default_world = os.path.join(pkg_share,'worlds','test_world_1.sdf')
 
 
