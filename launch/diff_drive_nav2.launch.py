@@ -24,6 +24,7 @@ def generate_launch_description():
     use_sim_time = LaunchConfiguration('use_sim_time')
     use_slam = LaunchConfiguration('use_slam')
     use_rviz = LaunchConfiguration('use_rviz')
+    use_navigation = LaunchConfiguration('navigation')
     world = LaunchConfiguration('world')
     map_file = LaunchConfiguration('map')
 
@@ -124,6 +125,7 @@ def generate_launch_description():
                 'navigation_launch.py'
             )
         ),
+        condition=IfCondition(use_navigation),
         launch_arguments={
             'use_sim_time': use_sim_time,
             'params_file': nav2_params
@@ -157,6 +159,11 @@ def generate_launch_description():
             'map',
             default_value=map_yaml,
             description='Full path to map yaml file when use_slam:=false'
+        ),
+        DeclareLaunchArgument(
+            'navigation',
+            default_value='true',
+            description='Launch Nav2 navigation stack (set false to use only localization + A*)'
         ),
 
         gz_launch,
