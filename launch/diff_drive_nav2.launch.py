@@ -11,14 +11,15 @@ import xacro
 
 def generate_launch_description():
     pkg_share = get_package_share_directory('diff_drive_gz_sim')
+    pkg_tcsm  = get_package_share_directory('tcsm_sim')
 
     xacro_description_file = os.path.join(pkg_share, 'model', 'robot.xacro')
     rviz_config = os.path.join(pkg_share, 'rviz', 'robot.rviz')
     bridge_params = os.path.join(pkg_share, 'parameters', 'bridge_parameters.yaml')
     slam_params = os.path.join(pkg_share, 'parameters', 'mapper_params_online_async.yaml')
     nav2_params = os.path.join(pkg_share, 'parameters', 'nav2_params.yaml')
-    map_yaml = os.path.join(pkg_share, 'maps', 'test_map_5.yaml')
-    default_world = os.path.join(pkg_share,'worlds','test_world_1.sdf')
+    map_yaml = os.path.join(pkg_tcsm, 'maps', 'restaurant_map.yaml')
+    default_world = os.path.join(pkg_tcsm, 'worlds', 'restaurant_world.sdf')
 
 
     use_sim_time = LaunchConfiguration('use_sim_time')
